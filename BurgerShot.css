@@ -1,0 +1,109 @@
+.emblem{width: 100%; height: 74px ; background-color: rgb(8, 4, 36); 
+display: flex; flex-direction: row; align-items: start; justify-content: center; gap: 2px;}
+.white{background-color: white; width: 72px; height: 72px; 
+display: flex; flex-direction: row; align-items: center; justify-content: center;}
+.blue{background-color: blue; width: 72px; height: 72px; 
+display: flex; flex-direction: row; align-items: start; justify-content: space-evenly;}
+.red{background-color: red; width: 72px; height: 72px; 
+display: flex; flex-direction: row; align-items: start; justify-content: space-evenly;}
+.logo{display: flex; align-items: center; justify-content: center; margin-top: 555px;}
+.whitel{background-color: white; width: 72px; height: 72px; display: flex; 
+flex-direction: row; align-items: center; justify-content: center; position: relative; z-index: 10;}
+.navig{ width: 1500px; height: 50px; display: flex; 
+flex-direction: row; align-items: center; justify-content: flex-start; margin-left: auto;}
+.emb{margin-left: 0px;}
+.embt{font-size: 51px; text-decoration: none; color: rgb(255, 136, 0); font-weight: 600;}
+.embti{font-size: 47px; text-decoration: none; color: orangered; font-weight: 600; margin-bottom: 25px;}
+.pri{width: 200px; height: 200px; display: flex; 
+flex-direction: row; align-items: center; justify-content: center; margin-top: 70px;}
+.pr{width: 1300px; height: 300px; margin: 0 auto; display: flex; 
+flex-direction: row; align-items: start; justify-content: flex-start; margin-top: 50px;}
+.priv{width: 1100px; height: 200px; display: flex; 
+flex-direction: column; align-items: start; justify-content: start; margin-top: 100px;}
+.privm{width: 1000px; height: 52px;}
+.nadbskrin{width: 1920px; height: auto; margin: 0 auto; 
+position: relative; display: flex; flex-direction: column;}
+.bskr{width: 1200px; height: 500px; margin: 30px auto;}
+.bskrin{width: 1200px; height: 400px; background-color: azure; 
+border: 7px solid red; margin: 0 auto; margin-top: 50px;}
+.bskrink{width: 1200px; height: 400px; background-color: azure; 
+border: 7px solid red; margin: 0 auto; margin-top: 50px;}
+.bshr{width: 100%; height: 500px; display: flex; position: absolute; 
+pointer-events: none; z-index: 1; top: 450px; left: 0;}
+.burr{position: absolute; top: 50px;}
+.hungry{display: block; width: 100%;}
+.podbskrin{position: absolute; top: 40px; left: 18.8%;}
+.krow{display: block; width: 100%;}
+.burrr{position: absolute; top: 0px; right: 0px;}
+.bur{display: block; width: 100%;}
+.text1{width: 1200px; height: auto; margin: 0 auto 40px auto; text-align: left;}
+.text1h{font-size: 30px; font-weight: bold; color: white; top: 20px; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;}
+.KYH{width: 812px; height: 252px; margin: 0 auto;}
+.kill{display: block; width: 100%;}
+.krowaka{display: block; width: 100px; height: 81px; top: 40px; left: 360px; position: absolute;}
+.bshrr{width: 100%; height: 500px; top: 450px; display: flex; position: absolute; z-index: 10;}
+.emblema{width: 100%; height: 74px ; background-color: rgb(8, 4, 36); 
+display: flex; flex-direction: row; align-items: start; justify-content: center; gap: 2px;}
+.hr{font-size: 33px; text-decoration: none; color: rgb(255, 136, 0); font-weight: 600;}
+.hr:hover{color: azure;}
+.hrr{font-size: 33px; text-decoration: none; color: rgb(255, 136, 0); margin-left: 60px; font-weight: 600;}
+.hrr:hover{color: azure;}
+.adbanner{position: relative; width: 1600px; height: 250px; margin: 0 auto;
+overflow: hidden; background-size: cover; background-position: center; background-image: url(Реклама.png); flex-shrink: 0;}
+.adfish{position: absolute; width: 600px; height: 185px; left: 20px; top: 32px; object-fit: contain;}
+.adbub1{position: absolute; width: 66px; height: 63px; left: 660px; top: 72px; opacity: 0; pointer-events: none;}
+.adbub2{position: absolute; width: 66px; height: 63px; left: 740px; top: 132px; opacity: 0; pointer-events: none;}
+.adbub3{position: absolute; width: 66px; height: 63px; left: 820px; top: 82px; opacity: 0; pointer-events: none;}
+.adbanner:hover .adbub1 {animation: vilet 0.25s steps(4, end) forwards,
+pivo 0.45s steps(2, end) 0.25s infinite;}
+.adbanner:hover .adbub2 {animation: vilet1 0.3s steps(4, end) 0.12s forwards,
+pivo 0.55s steps(2, end) 0.42s infinite;}
+.adbanner:hover .adbub3 {animation: vilet2 0.35s steps(4, end) 0.24s forwards,
+pivo 0.4s steps(2, end) 0.59s infinite;}
+@keyframes vilet{
+0%{opacity: 1; transform: translate(-75px, 32px) scale(0.2);}
+100%{opacity: 1; transform: translate(0px, 0px) scale(1);}}
+@keyframes vilet1{
+0%{opacity: 1; transform: translate(-155px, -28px) scale(0.2);}
+100%{opacity: 1; transform: translate(0px, 0px) scale(1);}}
+@keyframes vilet2{
+0%{opacity: 1; transform: translate(-235px, 22px) scale(0.2);}
+100%{opacity: 1; transform: translate(0px, 0px) scale(1);}}
+@keyframes pivo{
+0%{opacity: 1; transform: translate(0px, -10px) scale(1);}
+50%{transform: translate(0px, 10px) scale(1);}
+100%{opacity: 1; transform: translate(0px, -10px) scale(1);}}
+.podad{width: 290px; height: 251px; margin: 30px auto; display: block;}
+.privw{width: 1100px; height: 200px; display: flex; 
+flex-direction: column; align-items: start; justify-content: start; margin: 0 auto;}
+.privmw{width: 1000px; height: 52px; margin: 0 auto;}
+.embtw{font-size: 51px; text-decoration: none; color: rgb(255, 136, 0); font-weight: 600; text-align: center;}
+.nafig{position: sticky; top: 0; z-index: 100; padding: 10px 0; background-color: rgb(20, 10, 83);
+width: 1500px; margin-left: 400px;}
+.bskrinn{width: 600px; height: 450px; background-color: azure; 
+border: 4px solid red; flex-shrink: 0;}
+.bskrv{display: flex; flex-direction: row; align-items: flex-end; justify-content: flex-start; gap: 10px;}
+.ortext{width: fit-content; color: rgb(255, 136, 0); font-size: 30px; font-weight: bold; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;}
+.bskrn{width: 100%; color: rgb(255, 136, 0); font-size: 30px; font-weight: bold; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;}
+.ortext p, .bskrn p {margin: 4px 0;}
+.facti{display: flex; flex-direction: column; align-items: flex-start; gap: 60px; width: 1300px; margin: 0 auto;}
+.sixfact{width: fit-content; height: fit-content; flex-shrink: 0;
+color: white; font-size: 30px; font-weight: bold; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;}
+.ora{color: rgb(255, 136, 0);}
+.menu{width: 1200px; margin: 40px auto; display: flex; 
+flex-direction: column; align-items: flex-start; gap: 8px;}
+.menutext{width: 100%; color: white; font-size: 30px; font-weight: bold; text-align: left; margin-bottom: 25px; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;}
+.menutext p{margin: 4px 0;}
+.menuphoto{display: block; width: 900px; height: auto; margin: 15px 0 15px 100px}
+.bigortext{width: fit-content; color: rgb(255, 136, 0); font-size: 60px; font-weight: bold; margin-top: 20px; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;}
+.bigtext{font-size: 60px; font-weight: bold; color: white; top: 20px; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;}
+.bigortext p{margin: 0;}
+.nrestik{display: block; width: 100%; height: 100%; object-fit: cover;}
+.warning{width: 278px; height: 400px;}
+.neeshteeto{width: 600px; height: 374px;}
+.warning1{width: 288px; height: 400px;}
+.neeshteeto1{width: 600px; height: 350px;}
+.socset{width: 216px; height: 216px; z-index: 100; flex-shrink: 0; object-fit: contain; position: relative;}
+.socseti{width: 216px; height: 216px; z-index: 100; flex-shrink: 0; object-fit: contain; position: relative;}
+.bshrmenu{width: 100%; height: 500px; display: flex; position: absolute; 
+pointer-events: none; z-index: 1; top: 1200px; left: 0;}
